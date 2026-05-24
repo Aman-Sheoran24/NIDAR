@@ -1,0 +1,6 @@
+input_size: 640
+conf_threshold: 0.35
+iou_threshold: 0.45
+person_only: true
+gimbal_assume_nadir: true
+agl_source: rangefinder    # one of: rangefinder, alt_rel

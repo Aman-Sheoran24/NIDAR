@@ -1,0 +1,7 @@
+connection: /dev/ttyTHS1:921600   # or udpin:127.0.0.1:14550
+request_intervals_hz:
+  ATTITUDE: 50
+  GLOBAL_POSITION_INT: 10
+  MOUNT_STATUS: 10
+  RANGEFINDER: 20
+  VFR_HUD: 5

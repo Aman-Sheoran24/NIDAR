@@ -1,0 +1,8 @@
+# Dev-only deps. Use this for local testing on x86 (Windows/Linux/Mac)
+# Does NOT include tensorrt/pycuda (Jetson-only) or torch (heavy, optional)
+numpy>=1.24
+opencv-python>=4.8
+pyyaml>=6.0
+pymavlink>=2.4.40
+pyproj>=3.6
+pytest>=7.0

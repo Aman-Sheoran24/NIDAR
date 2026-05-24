@@ -1,0 +1,11 @@
+numpy>=1.24
+opencv-python>=4.8
+pyyaml>=6.0
+pymavlink>=2.4.40
+pyproj>=3.6
+onnx>=1.15
+onnxsim>=0.4.33
+# TensorRT and pycuda are installed via JetPack on Jetson; for x86 dev only:
+# tensorrt
+# pycuda
+torch>=2.0   # only needed for ONNX export from .pt

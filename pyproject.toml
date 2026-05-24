@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "NIDAR"
+version = "0.1.0"
+description = "YOLOv7-tiny person detection on Jetson Orin Nano + telemetry-driven GPS extraction"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Aman Sheoran" }]
+requires-python = ">=3.9"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"

@@ -1,0 +1,8 @@
+image_width: 1280
+image_height: 720
+camera_matrix:
+  - [924.3, 0.0, 640.1]
+  - [0.0, 923.7, 360.4]
+  - [0.0, 0.0, 1.0]
+dist_coefs: [-0.32, 0.11, 0.0003, -0.0008, -0.02]
+rms_reprojection_error: 0.42
